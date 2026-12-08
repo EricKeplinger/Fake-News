@@ -81,9 +81,9 @@ Entstanden als Abgabe für Agiles Projektmanagement an der FH Hagenberg, SS 2026
 
 ## Bildquellen
 
-| Datei | Verwendung | Quelle |
-|-------|------------|--------|
-| `img/Detektiv_Boy.png` | Hilfsdetektiv | *bitte ergänzen* |
-| `img/Frau_Chief.png` | Frau Chief | *bitte ergänzen* |
-| `img/Dr._Rumour.png` | Dr. Rumour | *bitte ergänzen* |
-| `img/Urkunde.png` | Detektiv-Urkunde | *bitte ergänzen* |
+| Datei | Verwendung | 
+|-------|------------|
+| `img/Detektiv_Boy.png` | Hilfsdetektiv | 
+| `img/Frau_Chief.png` | Frau Chief | 
+| `img/Dr._Rumour.png` | Dr. Rumour | 
+| `img/Urkunde.png` | Detektiv-Urkunde | 
