@@ -74,6 +74,10 @@ Die Seite muss über einen lokalen Webserver geöffnet werden, weil die Bilder �
 Entstanden als Abgabe für Agiles Projektmanagement an der FH Hagenberg, SS 2026.
 
 - Eric Keplinger
+- Tamara Winhofer
+- Emily Spiegl
+- Julia Hofer
+- Marijana Stojadinovic
 
 ## Bildquellen
 
