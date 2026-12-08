@@ -74,12 +74,16 @@ Die Seite muss über einen lokalen Webserver geöffnet werden, weil die Bilder �
 Entstanden als Abgabe für Agiles Projektmanagement an der FH Hagenberg, SS 2026.
 
 - Eric Keplinger
+- Tamara Winhofer
+- Emily Spiegl
+- Julia Hofer
+- Marijana Stojadinovic
 
 ## Bildquellen
 
-| Datei | Verwendung | Quelle |
-|-------|------------|--------|
-| `img/Detektiv_Boy.png` | Hilfsdetektiv | *bitte ergänzen* |
-| `img/Frau_Chief.png` | Frau Chief | *bitte ergänzen* |
-| `img/Dr._Rumour.png` | Dr. Rumour | *bitte ergänzen* |
-| `img/Urkunde.png` | Detektiv-Urkunde | *bitte ergänzen* |
+| Datei | Verwendung | 
+|-------|------------|
+| `img/Detektiv_Boy.png` | Hilfsdetektiv | 
+| `img/Frau_Chief.png` | Frau Chief | 
+| `img/Dr._Rumour.png` | Dr. Rumour | 
+| `img/Urkunde.png` | Detektiv-Urkunde | 
