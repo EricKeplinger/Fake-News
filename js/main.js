@@ -231,7 +231,7 @@ function showStartScreen() {
                     </button>
                 </div>
 
-                <img class="start-detective-img" src="../img/Detektiv_Boy.png" alt="Detektiv">
+                <img class="start-detective-img" src="img/Detektiv_Boy.png" alt="Detektiv">
             </div>
         </section>
     `;
@@ -263,7 +263,7 @@ function showIntro() {
         <section class="intro-screen">
             <div class="intro-layout-new">
                 <div class="intro-person-box">
-                    <img class="intro-person intro-chief" src="../img/Frau_Chief.png" alt="Frau Chief">
+                    <img class="intro-person intro-chief" src="img/Frau_Chief.png" alt="Frau Chief">
                 </div>
 
                 <div class="intro-card-new">
@@ -280,7 +280,7 @@ function showIntro() {
                 </div>
 
                 <div class="intro-person-box">
-                    <img class="intro-person intro-rumour" src="../img/Dr._Rumour.png" alt="Dr. Rumour">
+                    <img class="intro-person intro-rumour" src="img/Dr._Rumour.png" alt="Dr. Rumour">
                 </div>
             </div>
         </section>
@@ -340,7 +340,7 @@ function showCaseIntro(caseNumber) {
 
     app.innerHTML = `
         <section class="case-screen">
-            <img class="case-detective-img" src="../img/Detektiv_Boy.png" alt="Detektiv">
+            <img class="case-detective-img" src="img/Detektiv_Boy.png" alt="Detektiv">
 
             <div class="case-card">
                 <h1 class="case-title">
@@ -470,7 +470,7 @@ function showNextCase(caseNumber) {
             <div class="certificate-wrapper">
                 <img 
                     class="certificate-img" 
-                    src="../img/Urkunde.png" 
+                    src="img/Urkunde.png" 
                     alt="Detektiv-Urkunde für ${safeName}"
                 >
 
